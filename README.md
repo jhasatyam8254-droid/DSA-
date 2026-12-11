@@ -231,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0257-binary-tree-paths) |
 | [0301-remove-invalid-parentheses](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0387-first-unique-character-in-a-string) |
@@ -344,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0022-generate-parentheses) |
+| [0257-binary-tree-paths](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0257-binary-tree-paths) |
 | [0301-remove-invalid-parentheses](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0301-remove-invalid-parentheses) |
 ## Simulation
 |  |
@@ -421,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0257-binary-tree-paths](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0257-binary-tree-paths) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -429,4 +432,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0257-binary-tree-paths](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0257-binary-tree-paths) |
+## Depth-First Search
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->
