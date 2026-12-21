@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0136-single-number](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0136-single-number) |
+| [0139-word-break](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0139-word-break) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0189-rotate-array) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0036-valid-sudoku) |
+| [0139-word-break](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0139-word-break) |
 | [0169-majority-element](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0217-contains-duplicate) |
@@ -225,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0139-word-break](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0678-valid-parenthesis-string) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/jhasatyam8254-droid/DSA-/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -238,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0139-word-break](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0509-fibonacci-number) |
 ## String
 |  |
@@ -254,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0125-valid-palindrome) |
+| [0139-word-break](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0139-word-break) |
 | [0168-excel-sheet-column-title](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0205-isomorphic-strings) |
@@ -396,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0139-word-break) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -492,4 +498,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0493-reverse-pairs) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
