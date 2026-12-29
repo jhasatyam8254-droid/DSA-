@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0013-roman-to-integer) |
+| [0043-multiply-strings](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0067-add-binary) |
@@ -255,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0032-longest-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0125-valid-palindrome) |
@@ -385,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0067-add-binary) |
 | [0867-transpose-matrix](https://github.com/jhasatyam8254-droid/DSA-/tree/master/0867-transpose-matrix) |
